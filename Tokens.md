@@ -1,7 +1,7 @@
 ## Expressions
 * DECLARATION >> “DCL”
 * ASSIGNATION >> “DEFAULT”
-* VAR >> “[a-zA-Z_][a-zA-Z0-9_]”
+* VAR >> “[a-zA-Z_][a-zA-Z0-9_@#]”
 * INT >> “\d+” ( [0-9][0-9]* )
 * INICIO >> 'Inicio'
 * FINAL >> 'Final'
@@ -18,7 +18,7 @@
 * SINO >> "SiNo"
 * FINENCASO >> "Fin-EnCaso"
 * REPITA >> 'Repita'
-* HASTAENCONTRAR >>'HastaEncontrar'
+* HASTAENCONTRAR >> 'HastaEncontrar'
 * DESDE >> 'Desde'
 * HASTA >> 'Hasta'
 * HAGA >> 'Haga'
@@ -37,7 +37,11 @@
 * LESSER >> "<"
 * EQ >> "="
 * MINUS >> "-"
+* COMA >> ","
+* PARENTHESIS_LEFT >> "("
+* PARENTHESIS_RIGHT >> ")"
+* TWO_POINTS >> ":"
 
 ## Ignore
 
-* ignore >> " "
+* ignore >> " \t"
